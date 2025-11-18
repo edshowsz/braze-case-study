@@ -1,0 +1,37 @@
+# ...existing code...
+version: 2
+
+sources:
+  - name: raw
+    schema: main
+    tables:
+      - name: app_groups_view
+      - name: campaigns_view
+      - name: canvas_step
+      - name: tags_view
+      - name: users_behaviors_app_firstsession
+      - name: users_behaviors_app_sessionend
+      - name: users_behaviors_app_sessionstart
+      - name: users_behaviors_purchase
+      - name: users_behaviors_subscriptiongroup_globalstatechange
+      - name: users_behaviors_subscriptiongroup_statechange
+      - name: users_campaigns_conversion
+      - name: users_canvas_conversion
+      - name: users_canvas_experimentstep_conversion
+      - name: users_messages_contentcard_click
+      - name: users_messages_contentcard_send
+      - name: users_messages_email_click
+      - name: users_messages_email_delivery
+      - name: users_messages_email_open
+      - name: users_messages_email_send
+      - name: users_messages_email_unsubscribe
+      - name: users_messages_inappmessage_click
+      - name: users_messages_inappmessage_impression
+      - name: users_messages_pushnotification_open
+      - name: users_messages_pushnotification_send
+      - name: users_messages_sms_delivery
+      - name: users_messages_sms_send
+      - name: users_messages_sms_shortlinkclick
+      - name: users_messages_whatsapp_delivery
+      - name: users_messages_whatsapp_send
+      - name: workflows_view

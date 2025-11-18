@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "braze-case-study",
+  "private_key_id": "4916a004da683bf3852ca8ab80963ae0e52f0927",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCRxruHbfVsN+lH\n0LnnBKMmqTknyGb8eHCx+cSQz0iXuKcxrjskbvEQkQwfZxcyugySnlr/gENReER7\n/z94czKTGEIXAeX5Rezovdp36QNDDfuu0PLf1dyo5Jb+hEC6lf6n2JHvf6T0la2m\nouMccLPY9r6xKU1sDa7X23xhfSjN3XVsazg0k+ZjjIGN4sFIXok5HbuIdgTeuCLr\nLYlpzmUgR9IOB9PLkS5kPWLEHXzMv/sGr275cf1mrMWtWDr6ycJ1QPKZRd0Xb6M2\nFpkaLEqSY2LS10JHYFhdFoD04omxiyH0QVTTLW14Owt9RxmLMz2iK+nnwRQjzUIl\nbMV1o7qXAgMBAAECggEAJpTDUw+OEcsmaYRbf0Hh8Dx/TQEkCJPTt7bUCENkAguz\n7Fkhe/4EvQ62d6UwJZPJ+hABI3gN2QUMkwi2Aqnya63S6AXvmK6iCeMda/j2jQup\nXdYdQZJ3aRe+wrO78eX61O9jiFBvFvB6WgzoMMG/R5/eTkMRI5TnfmevnpmicAFT\nbUPzevcaaC4df4eY1KAMarxgUxOBCUxHrc4Oex1ja/11Eh3pVm7PvnBY0DSRUywl\n4fED9G4bkEA+e6urgkuMe3eZ0z/HeFukPqSgN9pYRsy9kdXmRp3H2y0ldNgy5l+A\nBLreFklZAzL3WvjXv2/Y5J1j4POJUomeEKiBV91MiQKBgQDCuoYU2kq5+KWrMU75\nQVUfPQkDfzjndoKGlUoQ9DQBNp37yU31iczvabZ/zY7Lvrms8kPMm/D7hIxAvksv\nsNYwcgvhN9PNFTaY+M7BFewsE7p4omd3cPxMPzFyWDkmTyeQbPqbzTtfCJG+cg9D\nHxHqd6nrKMnGHIc6XIuRCcRSlQKBgQC/pRQTj7xC0Wl9y9xoEvMGBe2t/jsXWAsW\n6QNcdV5uGxgWiWa8tDU9lmnK0tHLWE0awqfLbw1D2iFdTmxbY1nxsmJYWHaGI9uL\ntCdnqWnXfFPdxKSCyitVy7rOf2nxGDt5+BzeOqjJbatMzv9MgeQv3qfUpbx8Jm5q\n7v6a8uGZewKBgDUUMsgsWIIozL/FSQmYTWOed36EhzZQj3Ov7eiBKEvMX3Pqg12S\nmlIINr7PgUT4UBRcVS7Isv9cOf7L4CK3ySqba7GQTiNwzNkVuQXYu++n0QRhAGMG\nYT9HWmsYsTtICDjN++HMJ4rYAyIuZQqexXtr8t0u2REvZYz6/PAkAWehAoGAN11E\nWIZct9zxoeLkELjwtlu+F1br0UmhIoQ8cViC6EIxikk1gex5uQocE/klnJ4s4D89\n5Fp3tZNtshv218vy7w0+thEQZJ41Tb3E6ICb0CHdxKKLeDFZpZaOqBtNCtaaUBkq\nldTScCabpzvhq0OXHXEwgRFES4V6vq++pBroq8MCgYBy2Xn7Ts/zTnw4mPu71G2o\njxc++4nNJzAkdXOXxH5r9HOB0AKKwNZ028k5C7hn0fAnz73SQ0vCqR+GkSdb52Kk\n9O83O3gvaA/RDFG5ftl8hD92y4FmA0Jjvi9mUoysfDeevyLCwB9XeMvkJaxsCqd7\nfrVtBM4wHg5s/NUtab3kKg==\n-----END PRIVATE KEY-----\n",
+  "client_email": "braze-gsheets-access@braze-case-study.iam.gserviceaccount.com",
+  "client_id": "113303714324343717164",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/braze-gsheets-access%40braze-case-study.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

@@ -1,0 +1,7 @@
+dbtz:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../braze.db
+      schema: analytics
