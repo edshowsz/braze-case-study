@@ -47,14 +47,11 @@ is also a link to our metrics glossary to help customers understand the performa
 
 5. Put the datalake zipped file on the root of this project
 
-6. If the name of the zipped file is not 'DUMMY DATALAKE.zip' you'll need to change the DATALAKE_ZIP_PATH parameter on main file or rename the file to 'DUMMY DATALAKE.zip'
+6. Put the provided service account file on the root of this project (i attached it into greenhouse)
 
-7. run `python main.py`
+7. If the name of the zipped file is not 'DUMMY DATALAKE.zip' you'll need to change the DATALAKE_ZIP_PATH parameter on main file or rename the file to 'DUMMY DATALAKE.zip'
 
-8. It will create a "braze.db" file in the root of the project, stream the data into it, run de dbt models and sync some data to google sheets (the link to it is under the results section)
+8. run `python main.py`
 
-The service account file only access to the google sheets, soo unfortunally its not possible to mess with my gcloud projects ok? 
-
-
-
+9. It will create a "braze.db" file in the root of the project, stream the data into it, run de dbt models and sync some data to google sheets (the link to it is under the results section)
 

@@ -12,3 +12,4 @@ braze.db
 braze.db.tmp/
 DUMMY DATALAKE.zip
 logs/
+service_account.json
