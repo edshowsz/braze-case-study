@@ -38,19 +38,19 @@ is also a link to our metrics glossary to help customers understand the performa
 ### How to run locally this repository?
 
 1. Clone it to your machine
-<br>
+
 2. install [python's uv](https://docs.astral.sh/uv/getting-started/installation/) to package management
-<br>
+
 3. run `uv sync` to install the necessary packages
-<br>
+
 4. Download the datalake to your machine, we don't have it here because the size limit of the file, you'll need to ask to someone who have it :) 
-<br>
+
 5. Put the datalake zipped file on the root of this project
-<br>
+
 6. If the name of the zipped file is not 'DUMMY DATALAKE.zip' you'll need to change the DATALAKE_ZIP_PATH parameter on main file or rename the file to 'DUMMY DATALAKE.zip'
-<br>
+
 7. run `python main.py`
-<br>
+
 8. It will create a "braze.db" file in the root of the project, stream the data into it, run de dbt models and sync some data to google sheets (the link to it is under the results section)
 
 The service account file only access to the google sheets, soo unfortunally its not possible to mess with my gcloud projects ok? 
